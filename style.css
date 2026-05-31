@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f8ff;
+    color: #18324a;
+    line-height: 1.6;
+}
+
+.header {
+    background: linear-gradient( #21476f, #1f8f68);
+    color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-texto {
+    max-width: 750px;
+}
+
+.etiqueta,
+.subtitulo {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #1f8f68;
+    margin-bottom: 10px;
+}
+
+.hero .etiqueta {
+    color: #d6f5e8;
+}
+
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #21476f;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #21476f;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background-color: #ffffff;
+    color: #21476f;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+    background-color: #d6f5e8;
+}
+
+.bloque {
+    background-color: white;
+    margin: 30px 0;
+    padding: 60px 8%;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.intro {
+    text-align: center;
+}
+
+.nombre-proyecto {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1f8f68;
+    margin-bottom: 20px;
+}
+
+.bloque-verde {
+    background-color: #e8f7ef;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjeta {
+    background-color: #f4f8fb;
+    border-left: 6px solid #1f8f68;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: -8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.dos-columnas article {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+.aliados {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.aliados span {
+    background-color: #21476f;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.calculadora {
+    background-color: #f9fbff;
+}
+
+.formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #c7d8e8;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    background-color: #1f8f68;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #176b4f;
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #e8f7ef;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.video {
+    text-align: center;
+}
+
+.texto-video {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.video-placeholder {
+    margin-top: 30px;
+    padding: 50px;
+    background: linear-gradient(135deg, #21476f, #1f8f68);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.video-boton {
+    display: inline-block;
+    padding: 18px 35px;
+    background-color: white;
+    color: #21476f;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.video-boton:hover {
+    transform: scale(1.05);
+    background-color: #d6f5e8;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #21476f;
+    color: white;
+    border-radius: 20px;
+}
+
+@media (max-width: 900px) {
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    .tarjetas,
+    .dos-columnas {
+        grid-template-columns: 1fr;
+    }
+}
